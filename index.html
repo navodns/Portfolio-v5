@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ======================================================
+         SEO / META
+         Change the title, description and OG tags below.
+    ====================================================== -->
+    <title>Navod NS | Creative Technologist &amp; Developer</title>
+    <meta name="description" content="Navod NS — Creative Technologist based in Sri Lanka. Design, development, video, motion graphics and technology combined into meaningful digital experiences.">
+    <meta name="author" content="Navod NS">
+
+    <!-- Open Graph placeholders -->
+    <meta property="og:title" content="Navod NS | Creative Technologist & Developer">
+    <meta property="og:description" content="Design • Development • Technology • Creativity">
+    <meta property="og:type" content="website">
+    <!-- REPLACE WITH YOUR OWN OG IMAGE -->
+    <meta property="og:image" content="images/profile/navod.png">
+
+    <!-- Favicon placeholder — replace assets/favicon.png with your own icon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS — scroll animation library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css">
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ======================================================
+         PRELOADER
+         Simple loading screen shown while the page boots up.
+    ====================================================== -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-mark">NS</div>
+    </div>
+
+    <!-- ======================================================
+         CUSTOM CURSOR GLOW (desktop only, disabled on mobile in JS)
+    ====================================================== -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- ======================================================
+         NAVIGATION
+    ====================================================== -->
+    <header class="navbar" id="navbar">
+        <div class="navbar-inner">
+            <a href="#home" class="logo">NAVOD<span>NS</span></a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active-link" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+                <a href="#education" class="nav-link" data-section="education">Education</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </nav>
+
+            <a href="#contact" class="nav-cta">Let's Talk</a>
+
+            <!-- Mobile hamburger button -->
+            <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Mobile menu panel -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#experience" class="mobile-link">Experience</a>
+            <a href="#education" class="mobile-link">Education</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+    </header>
+
+    <!-- ======================================================
+         HERO SECTION
+    ====================================================== -->
+    <section class="hero" id="home">
+
+        <!-- Animated background: canvas particle network -->
+        <canvas class="hero-canvas" id="heroCanvas"></canvas>
+        <div class="hero-grid"></div>
+        <div class="hero-fade"></div>
+
+        <div class="hero-inner">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="900">
+                <p class="hero-eyebrow"><span class="eyebrow-dot"></span> Creative Technologist &mdash; Sri Lanka</p>
+
+                <h1 class="hero-name">NAVOD<span class="hero-name-accent">NS</span></h1>
+
+                <div class="hero-rotator">
+                    <span class="hero-rotator-prefix">I</span>
+                    <span class="hero-rotator-word" id="heroRotatorWord">DESIGN</span>
+                </div>
+
+                <!-- REPLACE WITH YOUR ABOUT / INTRO TEXT -->
+                <p class="hero-statement">
+                    Creative technologist combining design, development, media and technology
+                    to build meaningful digital experiences.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>Explore My Work</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+
+                <div class="hero-socials">
+                    <!-- ADD YOUR LINKEDIN LINK -->
+                    <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <!-- ADD YOUR GITHUB LINK -->
+                    <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <!-- ADD YOUR YOUTUBE LINK -->
+                    <a href="#" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <!-- ADD YOUR FACEBOOK LINK -->
+                    <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-portrait" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="portrait-glow"></div>
+                <!-- Replace the image below with images/profile/navod.png -->
+                <img src="images/profile/navod.png" alt="Portrait of Navod NS" class="portrait-img" id="portraitImg" onerror="this.style.display='none'; document.getElementById('portraitFallback').style.display='flex';">
+                <div class="portrait-fallback" id="portraitFallback">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Add your portrait at<br><code>images/profile/navod.png</code></span>
+                </div>
+                <div class="portrait-frame"></div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"><div class="scroll-dot"></div></div>
+        </div>
+    </section>
+
+    <!-- ======================================================
+         ABOUT SECTION
+    ====================================================== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <p class="section-eyebrow" data-aos="fade-up">01 &mdash; About</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">A little about me</h2>
+
+            <div class="about-grid">
+                <div class="about-text" data-aos="fade-up" data-aos-delay="150">
+                    <!-- REPLACE WITH YOUR ABOUT TEXT -->
+                    <p>
+                        I'm interested in technology, computer science, design, media, electronics
+                        and creative problem solving. I enjoy combining technical skills with visual
+                        creativity to build useful and engaging projects &mdash; from clean interfaces
+                        and motion graphics to small electronics builds.
+                    </p>
+                    <p>
+                        I studied the Physical Science stream (Combined Mathematics, Physics, Chemistry)
+                        and I'm currently sharpening my skills across web development, AI tools and
+                        content creation, always looking for the next thing worth building.
+                    </p>
+                </div>
+
+                <div class="about-stats" data-aos="fade-up" data-aos-delay="250">
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="20">0</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="12">0</span>
+                        <span class="stat-label">Skills</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="15">0</span>
+                        <span class="stat-label">Technologies</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="30">0</span>
+                        <span class="stat-label">Creative Works</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================
+         SKILLS SECTION
+    ====================================================== -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <p class="section-eyebrow" data-aos="fade-up">02 &mdash; Skills</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">What I work with</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-category-header">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Development</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li><i class="fa-brands fa-html5"></i> HTML</li>
+                        <li><i class="fa-brands fa-css3-alt"></i> CSS</li>
+                        <li><i class="fa-brands fa-js"></i> JavaScript</li>
+                        <li><i class="fa-brands fa-python"></i> Python</li>
+                        <li><i class="fa-brands fa-git-alt"></i> Git / GitHub</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-category-header">
+                        <i class="fa-solid fa-pen-nib"></i>
+                        <h3>Design</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li><i class="fa-brands fa-adobe"></i> Photoshop</li>
+                        <li><i class="fa-solid fa-bezier-curve"></i> Illustrator</li>
+                        <li><i class="fa-solid fa-film"></i> After Effects</li>
+                        <li><i class="fa-solid fa-clapperboard"></i> Premiere Pro</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-category-header">
+                        <i class="fa-solid fa-microchip"></i>
+                        <h3>Technology</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li><i class="fa-solid fa-laptop-code"></i> Computer Science</li>
+                        <li><i class="fa-solid fa-bolt"></i> Electronics</li>
+                        <li><i class="fa-solid fa-microchip"></i> Arduino / ESP8266</li>
+                        <li><i class="fa-solid fa-robot"></i> AI Tools</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
+                    <div class="skill-category-header">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <h3>Creative</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li><i class="fa-solid fa-swatchbook"></i> Graphic Design</li>
+                        <li><i class="fa-solid fa-scissors"></i> Video Editing</li>
+                        <li><i class="fa-solid fa-shapes"></i> Motion Graphics</li>
+                        <li><i class="fa-solid fa-camera"></i> Photography / Videography</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================
+         WHAT I DO SECTION
+    ====================================================== -->
+    <section class="section what-i-do" id="what-i-do">
+        <div class="container">
+            <p class="section-eyebrow" data-aos="fade-up">03 &mdash; What I Do</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Four disciplines, one process</h2>
+
+            <div class="do-grid">
+                <div class="do-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fa-solid fa-code do-icon"></i>
+                    <h3>Development</h3>
+                    <p>Building clean and interactive digital experiences.</p>
+                </div>
+                <div class="do-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fa-solid fa-palette do-icon"></i>
+                    <h3>Design</h3>
+                    <p>Creating visual identities, posters, thumbnails and digital artwork.</p>
+                </div>
+                <div class="do-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fa-solid fa-video do-icon"></i>
+                    <h3>Video &amp; Motion</h3>
+                    <p>Editing cinematic video and creating motion graphics.</p>
+                </div>
+                <div class="do-card" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fa-solid fa-atom do-icon"></i>
+                    <h3>Technology</h3>
+                    <p>Experimenting with electronics, software, AI and creative technology.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================
+         PROJECTS SECTION
+         Project cards are generated automatically from
+         js/script.js — see the "ADD / EDIT YOUR PROJECTS HERE"
+         section in that file.
+    ====================================================== -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <p class="section-eyebrow" data-aos="fade-up">04 &mdash; Projects</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Selected work</h2>
+
+            <!-- Filter buttons are generated automatically too, based on project categories -->
+            <div class="project-filters" id="projectFilters" data-aos="fade-up" data-aos-delay="150"></div>
+
+            <!-- Project cards get inserted here by JavaScript -->
+            <div class="project-grid" id="projectGrid"></div>
+        </div>
+    </section>
+
+    <!-- Project detail modal -->
+    <div class="project-modal" id="projectModal">
+        <div class="project-modal-backdrop" id="projectModalBackdrop"></div>
+        <div class="project-modal-content">
+            <button class="project-modal-close" id="projectModalClose" aria-label="Close project details">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="project-modal-media" id="projectModalMedia"></div>
+            <div class="project-modal-body">
+                <span class="project-modal-category" id="projectModalCategory"></span>
+                <h3 id="projectModalTitle"></h3>
+                <p id="projectModalDescription"></p>
+                <div class="project-modal-tools" id="projectModalTools"></div>
+                <div class="project-modal-actions">
+                    <a href="#" class="btn btn-primary" id="projectModalLink" target="_blank" rel="noopener">
+                        <span>View Project</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <a href="#" class="btn btn-outline" id="projectModalGithub" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-github"></i>
+                        <span>Code</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================================================
+         EXPERIENCE SECTION
+         Edit the timeline items directly below.
+    ====================================================== -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <p class="section-eyebrow" data-aos="fade-up">05 &mdash; Experience</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Where I've worked</h2>
+
+            <div class="timeline">
+
+                <!-- TIMELINE ITEM — duplicate this block to add another role -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2024 &mdash; Present</span>
+                        <h3 class="timeline-role">Freelance Creative Technologist</h3>
+                        <p class="timeline-org">Self-employed</p>
+                        <p class="timeline-desc">
+                            Taking on design, video editing and small web development projects for
+                            clients, handling everything from concept to final delivery.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>Design</span>
+                            <span>Video Editing</span>
+                            <span>Web Development</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TIMELINE ITEM -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2023</span>
+                        <h3 class="timeline-role">Content Creator</h3>
+                        <p class="timeline-org">Personal Channels</p>
+                        <p class="timeline-desc">
+                            Produced photography, video and motion graphics content, learning the
+                            full pipeline from shooting to final edit.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>Photography</span>
+                            <span>Motion Graphics</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================
+         EDUCATION SECTION
+    ====================================================== -->
+    <section class="section education" id="education">
+        <div class="container">
+            <p class="section-eyebrow" data-aos="fade-up">06 &mdash; Education</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Academic background</h2>
+
+            <div class="education-grid">
+
+                <!-- EDUCATION CARD — duplicate this block to add another entry -->
+                <div class="education-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="education-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <span class="education-year">2024</span>
+                    <h3>Vidyartha College, Kandy</h3>
+                    <p class="education-subject">Physical Science &mdash; Combined Mathematics, Physics, Chemistry</p>
+                    <p class="education-desc">
+                        Completed the Physical Science stream, building a strong foundation in
+                        analytical thinking that now supports my technical and creative work.
+                    </p>
+                </div>
+
+                <!-- EDUCATION CARD -->
+                <div class="education-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="education-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <span class="education-year">Ongoing</span>
+                    <h3>Self-Directed Learning</h3>
+                    <p class="education-subject">Web Development, AI &amp; Creative Technology</p>
+                    <p class="education-desc">
+                        Continuously learning HTML, CSS, JavaScript, AI tools and electronics
+                        through hands-on projects.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================
+         CONTACT SECTION
+    ====================================================== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <p class="section-eyebrow" data-aos="fade-up">07 &mdash; Contact</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Let's build something together</h2>
+            <p class="contact-intro" data-aos="fade-up" data-aos-delay="150">
+                Have a project in mind, an internship opening, or just want to say hello?
+                My inbox is open.
+            </p>
+
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-up" data-aos-delay="200">
+                    <!-- REPLACE WITH YOUR EMAIL -->
+                    <a href="mailto:hello@navodns.com" class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>hello@navodns.com</span>
+                    </a>
+                    <!-- ADD YOUR LINKEDIN LINK -->
+                    <a href="#" target="_blank" rel="noopener" class="contact-item">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <!-- ADD YOUR GITHUB LINK -->
+                    <a href="#" target="_blank" rel="noopener" class="contact-item">
+                        <i class="fa-brands fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <!-- ADD YOUR FACEBOOK LINK -->
+                    <a href="#" target="_blank" rel="noopener" class="contact-item">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <span>Facebook</span>
+                    </a>
+                    <!-- ADD YOUR YOUTUBE LINK -->
+                    <a href="#" target="_blank" rel="noopener" class="contact-item">
+                        <i class="fa-brands fa-youtube"></i>
+                        <span>YouTube</span>
+                    </a>
+                </div>
+
+                <!--
+                    CONTACT FORM
+                    This is a static form with no backend yet.
+                    To make it actually send emails, connect a service such as:
+                      - Formspree (https://formspree.io)
+                      - EmailJS (https://www.emailjs.com)
+                    Then replace the form "action" attribute or the JS submit
+                    handler in js/script.js (search for "CONTACT FORM").
+                -->
+                <form class="contact-form" id="contactForm" data-aos="fade-up" data-aos-delay="300">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="formName">Name</label>
+                            <input type="text" id="formName" name="name" required placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="formEmail">Email</label>
+                            <input type="email" id="formEmail" name="email" required placeholder="you@example.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="formSubject">Subject</label>
+                        <input type="text" id="formSubject" name="subject" required placeholder="What's this about?">
+                    </div>
+                    <div class="form-group">
+                        <label for="formMessage">Message</label>
+                        <textarea id="formMessage" name="message" required rows="5" placeholder="Tell me a bit about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-submit">
+                        <span>Send Message</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <p class="form-status" id="formStatus"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================
+         FOOTER
+    ====================================================== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="footer-logo">NAVOD NS</span>
+                <span class="footer-tagline">Design &bull; Development &bull; Technology &bull; Creativity</span>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+
+            <p class="footer-copy">&copy; <span id="footerYear"></span> Navod NS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- ======================================================
+         SCRIPTS
+    ====================================================== -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
